@@ -86,7 +86,7 @@ types-python-dateutil==2.9.0.20250708
 typing_extensions==4.14.1
 typing-inspection==0.4.1
 uamqp==1.6.11
-urllib3==2.6.3
+urllib3==2.7.0
 uvicorn==0.18.3
 wrapt==1.17.2
 zipp==3.23.0
